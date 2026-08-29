@@ -1,5 +1,5 @@
 # production stage
-FROM nginx:stable-alpine as production-stage
+FROM nginx:1.30.3-alpine as production-stage
 
 HEALTHCHECK --interval=30s --timeout=5s --retries=3 \
   CMD curl -fsSL http://localhost:8080/health || exit 1
